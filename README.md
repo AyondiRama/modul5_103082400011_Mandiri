@@ -1,2 +1,2 @@
-# tpmodul5_103082400011_pendahuluan
-Praktikum KPL Modul 5 Pendahuluan Generic Class 
+# modul5_103082400011_Mandiri
+Modul 5 KPL mandiri 
